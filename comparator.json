@@ -1,0 +1,8 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos596.erdos_596.variants.C4_free_countable_escape"
+  ],
+  "enable_nanoda": false
+}
